@@ -8,7 +8,7 @@ sample follows the exact law  N(t) = N0 * exp(-lam * t).
 
 Two versions are provided so you can compare their speed:
   - simulate_loop : a pure-Python loop over every atom (slow)
-  - simulate      : a vectorised NumPy version (fast)
+  - s-imulate      : a vectorised NumPy version (fast)
 Both return an array of the atom count at each time step.
 """
 

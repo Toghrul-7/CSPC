@@ -1,1 +1,2 @@
-# CSPC
+## PW1 Lab B
+The observed data shows an exponential decrease in count over time, which closely matches the analytical decay law $N_0 e^{-\lambda t}$. The Snakemake pipeline automates figure generation by tracking file timestamps and rerunning `plot.py` only when input files change.
