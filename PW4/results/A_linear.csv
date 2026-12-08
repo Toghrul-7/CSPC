@@ -1,0 +1,2 @@
+train RMSE,test RMSE,test MAE,train R2,train adj R2,test R2
+10.0018,11.1913,8.8953,0.6099,0.6059,0.5802

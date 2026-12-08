@@ -1,0 +1,4 @@
+model,p,test R2
+"linear, raw features",8,0.5802
+"linear, log(age)",8,0.8037
+"linear, log(age) + w/b",8,0.8064

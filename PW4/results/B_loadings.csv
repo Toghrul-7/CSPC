@@ -1,0 +1,14 @@
+,PC1,PC2
+alcohol,0.1443,0.4837
+malic_acid,-0.2452,0.2249
+ash,-0.0021,0.3161
+alcalinity_of_ash,-0.2393,-0.0106
+magnesium,0.142,0.2996
+total_phenols,0.3947,0.065
+flavanoids,0.4229,-0.0034
+nonflavanoid_phenols,-0.2985,0.0288
+proanthocyanins,0.3134,0.0393
+color_intensity,-0.0886,0.53
+hue,0.2967,-0.2792
+od280/od315_of_diluted_wines,0.3762,-0.1645
+proline,0.2868,0.3649
