@@ -1,0 +1,5 @@
+seismogram_A.csv: P wave at 108.42 s, S wave at 144.08 s. Distance 306.1 km, origin time 59.04 s. Peak ground velocity 1.510 cm/s, magnitude M = 6.66.
+seismogram_B.csv: P wave at 84.25 s, S wave at 102.43 s. Distance 156.1 km, origin time 59.08 s. Peak ground velocity 0.571 cm/s, magnitude M = 5.36.
+
+Closer earthquake: seismogram_B.csv.
+Stronger earthquake: seismogram_A.csv.
